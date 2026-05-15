@@ -1,0 +1,237 @@
+/*Start NavBar*/
+.navv{
+    background-color: transparent;
+    transition: 0.4s;
+    padding: 15px 0;
+}
+
+.navv.scrolled{
+    background-color:lightseagreen;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.colored{
+    background-color:lightseagreen;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+/*End NavBar*/
+
+
+/*Start Butttons*/
+.btn {
+    transition: all 0.3s ease;
+}
+.btn:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+/*End Butttons*/
+
+
+/*Start Services*/
+.service-card {
+    border-radius: 20px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(32, 178, 170, 0.3);
+}
+.service-img {
+    height: 200px;
+    object-fit: cover;
+}
+/*End Services*/
+
+
+/*Start Reviews*/
+.testimonials {
+    background-color: #f8f9fa;
+}
+.title-color {
+    color: lightseagreen;
+}
+.testimonial-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 40px 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-top: 5px solid lightseagreen;
+    transition: 0.3s ease;
+}
+.testimonial-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(32, 178, 170, 0.25);
+}
+.testimonial-card h4 {
+    color: lightseagreen;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+.testimonial-card p {
+    color: #666;
+    line-height: 1.8;
+}
+.custom-icon {
+    background-color: lightseagreen;
+    border-radius: 50%;
+    padding: 18px;
+}
+/*End Reviews*/
+
+
+/*Start doctors cards*/
+.doctor-card{
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.doctor-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+/*End doctors cards*/
+
+
+/*Start login form*/
+body.login-page{
+    margin:0;
+    padding:0;
+    font-family: 'Poppins', sans-serif;
+    background:#f4f9f8;
+}
+/* Left Side */
+.login-info{
+    width:50%;
+    background:linear-gradient(135deg,#0f766e,#14b8a6);
+    color:white;
+    padding:80px;
+    align-items:center;
+    justify-content:center;
+}
+
+.logo-icon{
+    width:80px;
+    height:80px;
+    border-radius:20px;
+    background:rgba(255,255,255,.2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:25px;
+}
+
+.logo-icon i{
+    font-size:35px;
+}
+
+.login-info h1{
+    font-size:50px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.login-info p{
+    font-size:18px;
+    line-height:1.8;
+    color:rgba(255,255,255,.85);
+}
+
+/* Right Side */
+.login-form-side{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+/* Card */
+.login-card{
+    width:100%;
+    max-width:420px;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.login-card h2{
+    font-weight:700;
+    margin-bottom:10px;
+    color:#0f172a;
+}
+
+/* Inputs */
+.custom-input{
+    border:1px solid #dbe4e4;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.custom-input .input-group-text{
+    background:#f0fdfa;
+    border:none;
+    color:#0f766e;
+}
+
+.custom-input .form-control{
+    border:none;
+    box-shadow:none;
+    padding:12px;
+}
+
+.custom-input:focus-within{
+    border-color:#14b8a6;
+    box-shadow:0 0 0 3px rgba(20,184,166,.15);
+}
+
+/* Button */
+.custom-btn {
+    background:#14b8a6;
+    border:none;
+    padding:12px;
+    border-radius:12px;
+    font-weight:600;
+    transition:.3s;
+}
+.custom-btn:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    background:#0f766e;
+}
+
+
+/* Register */
+.register-text{
+    text-align:center;
+    margin-top:25px;
+    color:#64748b;
+}
+
+.register-text a{
+    color:#0f766e;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.register-text a:hover{
+    text-decoration:underline;
+}
+
+/* Responsive */
+@media(max-width:992px){
+
+    .login-info{
+        display:none !important;
+    }
+
+    .login-form-side{
+        width:100%;
+    }
+}
+/*End login Form*/
